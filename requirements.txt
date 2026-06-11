@@ -1,4 +1,4 @@
-wsgidav==2.4.1
+wsgidav==4.3.4
 pyspider
 peewee
 litecli
